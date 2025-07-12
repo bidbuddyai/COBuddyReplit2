@@ -1,7 +1,6 @@
 Build a next-generation, AI-powered Change Order Creator web app with a bold, modern interface.
 Primary color: #03512A (deep green).
-Use my OpenAI API key (4o-mini/4o/4.1) as needed:
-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
+Use OpenAI API key (4o-mini/4o/4.1) as needed (configured via environment variables for security).
 
 CORE REQUIREMENTS (REFERENCE FILES ARE PDF)
 All rate, log, and template files are PDFs:
