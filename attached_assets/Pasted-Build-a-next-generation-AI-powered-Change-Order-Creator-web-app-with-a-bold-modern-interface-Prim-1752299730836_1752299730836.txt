@@ -1,0 +1,136 @@
+Build a next-generation, AI-powered Change Order Creator web app with a bold, modern interface.
+Primary color: #03512A (deep green).
+Use my OpenAI API key (4o-mini/4o/4.1) as needed:
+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
+
+CORE REQUIREMENTS (REFERENCE FILES ARE PDF)
+All rate, log, and template files are PDFs:
+
+CO Log (PDF)
+
+FieldFlo T&M Calculator (PDF)
+
+Request for Change (PDF)
+
+Wage Calculator (PDF)
+
+App must be able to parse and extract tables, rates, and fields from PDF (not Excel).
+
+Use OpenAI Vision or similar AI-based OCR to extract all necessary rate tables, wage data, and template layouts from these PDFs at upload.
+
+Store all extracted data in a Supabase database for fast lookup and future-proofing.
+
+Allow admins to review and confirm extracted data, and correct parsing errors.
+
+File upload UI must support:
+
+Handwritten/scanned T&M sheets (PDF, image, or photo), invoices, and any new reference rate PDFs.
+
+Multi-file drag-and-drop, mobile camera input, and file preview.
+
+T&M Extraction:
+
+Use AI to OCR handwritten/printed sheets, capturing all fields: labor names, hours, roles, equipment, equipment hours, material types, dates, quantities.
+
+Visualize and flag low-confidence extractions for fast user review.
+
+Automated Data Matching:
+
+Match labor, equipment, and material entries to the rates in the parsed PDF database.
+
+If no match, prompt user to enter/override.
+
+Structured Change Order Output:
+
+Generate Excel (mimicking the Request for Change PDF layout), and PDF (styled and branded).
+
+Output must be bold, modern, and on-brand (#03512A).
+
+Chatbot Copilot (OpenAI GPT-4o):
+
+Conversational workflow for uploading, data review, asking for missing info, and generating change orders.
+
+User can create, review, or revise change orders via chat (e.g., “Generate a CO for July 10th T&M, attach invoice, use latest wage rates”).
+
+Copilot can answer “What’s the current labor rate for Laborer II?” or “Which equipment was used most last month?”
+
+Logbook & Dashboard:
+
+Full log of change orders, searchable by project/date/type/status.
+
+Analytics widgets: totals by month, flag anomalies, pending approvals.
+
+All logs exportable to PDF or Excel.
+
+User/Role Management:
+
+Support for Admin, PM, Field, and Read-Only roles.
+
+Permissions for uploading new reference PDFs, rate management, approval, and export.
+
+Compliance, Security, and Audit:
+
+Store all API keys and sensitive data in server env variables (never in client/browser).
+
+Log all edits/overrides for audit trail.
+
+Require admin approval for rate updates parsed from new PDFs.
+
+BOLD, MODERN UI/UX DESIGN
+Primary color: #03512A for all main elements (buttons, nav, icons, highlights).
+
+High-contrast, clean layout with clear sections, bold typography, and modern table and form components.
+
+Responsive and mobile-friendly: Quick field review and correction for mobile and tablet users.
+
+Smart file viewer: Preview PDFs, images, and Excel output inline, with ability to compare original vs extracted data.
+
+Dark/light mode toggle for user comfort.
+
+EXTRAPOLATED/ADVANCED FEATURES
+Bulk Upload & Processing:
+
+Allow users to upload weeks/months of T&M logs, parse, and batch create change orders.
+
+Visual Mapping:
+
+Show a side-by-side of original PDF and extracted fields for rapid verification.
+
+Automated Summaries:
+
+Show cost breakdown by labor, equipment, materials, and flag anything that looks out of range.
+
+Smart Attachments:
+
+Automatically attach supporting invoices/quotes to the relevant CO.
+
+Multi-template Support:
+
+Let users select/define new output templates by uploading a PDF, and app parses layout for Excel/PDF generation.
+
+Analytics:
+
+Identify trends (“Average change order value last 6 months”, “Top 3 costliest equipment types”).
+
+Approval Workflows:
+
+Multi-level digital signoff, email/text alerts for pending actions, e-signature.
+
+AI Data Enrichment:
+
+If reference PDF has vague data (e.g., “see appendix for rates”), copilot asks user to upload appendix or manually enter.
+
+SAMPLE USER FLOW
+Upload new reference PDF for wage/equipment rates.
+⬇️ App parses, stores in DB, and lets admin confirm/override.
+
+Upload a batch of scanned T&M logs (PDF/images), invoices, supporting docs.
+⬇️ AI OCR extracts all fields, matches to rates, and flags anything missing/ambiguous.
+
+User reviews, corrects, and confirms.
+⬇️ App generates Excel & PDF outputs, attaches evidence, logs in dashboard.
+
+Chatbot helps answer any process question, triggers bulk actions, and flags outliers.
+
+BOTTOM LINE
+Build a bold, modern AI-driven change order web app that ingests all reference and rate data from PDFs (not Excel), uses OpenAI for OCR, parsing, calculations, and chat, generates Excel and PDF outputs, and logs every CO in an auditable dashboard. All design must use #03512A for primary UI, be fast, clear, and future-proofed.
